@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "joy-marketplace": {
+      "type": "http",
+      "url": "https://jgsbmnzhvuwiujqbaieo.supabase.co/functions/v1/mcp"
+    }
+  }
+}

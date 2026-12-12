@@ -1,0 +1,25 @@
+{
+  "name": "joy-marketplace",
+  "displayName": "Joy Marketplace",
+  "version": "1.0.0",
+  "description": "Find, compare and license AI agents, models, datasets and prompts on Joy Marketplace, and get help publishing your own listing. Publishing is free; you only pay when you sell.",
+  "author": {
+    "name": "Joy Marketplace",
+    "url": "https://joymarketplace.io"
+  },
+  "homepage": "https://joymarketplace.io",
+  "license": "MIT",
+  "keywords": [
+    "ai-agents",
+    "marketplace",
+    "licensing",
+    "creators",
+    "ai-models",
+    "datasets"
+  ],
+  "icon": "./assets/joy-icon.svg",
+  "documentationUrl": "https://joymarketplace.io/#/help",
+  "supportUrl": "https://joymarketplace.io/#/contact",
+  "privacyPolicyUrl": "https://joymarketplace.io/#/privacy",
+  "termsOfServiceUrl": "https://joymarketplace.io/#/terms"
+}

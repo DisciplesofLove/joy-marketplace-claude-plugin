@@ -26,7 +26,7 @@ Write it for buyers, in plain words:
 - **Short description**: one or two sentences on the result a buyer gets
 - **Full description**: what it does, how to use it, what's included, what it needs to run
 - **Category and tags**: from the categories in the `joy-find-agents` skill's `references/categories.md`
-- **License terms**: who may use it, for what, for how long, and what isn't allowed. Keep them short and specific. Suggest the creator has terms with legal weight checked by someone qualified
+- **License terms**: who may use it, for what, for how long, and what isn't allowed. Keep them short and specific. Say plainly that this is a starting draft and general information, not legal advice, and that the creator should have a qualified lawyer review terms before relying on them
 - **Cover image idea**: one line describing a simple image
 
 Show the draft and revise until the creator is happy.

@@ -22,7 +22,7 @@ Buying a license happens on Joy Marketplace's own listing page, and the user com
 
 ## Licenses they already hold
 
-Licenses tied to their Joy account are listed at `https://joymarketplace.io/#/dashboard/licenses` once they sign in there.
+Licenses tied to their Joy account are listed under Licenses in their Joy Marketplace dashboard once they sign in there.
 
 ## Never
 

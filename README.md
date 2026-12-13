@@ -1,6 +1,6 @@
 # Joy Marketplace for Claude
 
-![Joy Marketplace](assets/joy-icon.svg)
+![Joy Marketplace](assets/joy-icon.png)
 
 Find AI agents, models, datasets and prompts on [Joy Marketplace](https://joymarketplace.io), check a license before you buy, and get help writing, pricing and publishing your own listing, without leaving Claude.
 
@@ -19,7 +19,7 @@ Joy Marketplace is where creators sell licenses to their AI and keep ownership o
 
 This plugin is four skills. It has no connector and runs no code.
 
-- `joy-find-agents`: work out what you need and open Joy's catalog already searched and filtered for it, then compare the listings you find
+- `joy-find-agents`: work out what you need, which category and search words to use on Joy Marketplace, then compare the listings you find
 - `joy-license-check`: explain in general terms what a listing's license wording usually covers, and what to ask the creator before you buy
 - `joy-publish-listing`: draft your title, description, terms and price, then walk you through publishing for free on the web or in the JoyCreate desktop app
 - `joy-pricing`: marketplace fees, what creators keep, and Joy Cloud plans
@@ -34,7 +34,7 @@ Claude never buys, pays, signs or publishes anything for you. Buying a license, 
 
 ## Data
 
-The plugin sends nothing anywhere. It has no connector, makes no network calls and stores nothing. It gives you links to Joy Marketplace's website, which you open yourself. See the [Joy Marketplace privacy policy](https://joymarketplace.io/#/privacy) and [terms](https://joymarketplace.io/#/terms).
+The plugin sends nothing anywhere. It has no connector, makes no network calls and stores nothing. It points you to pages on Joy Marketplace's website, which you open yourself. See the [Joy Marketplace privacy policy](https://joymarketplace.io/#/privacy) and [terms](https://joymarketplace.io/#/terms).
 
 ## Support
 
@@ -42,4 +42,4 @@ Help: https://joymarketplace.io/#/help. Contact: https://joymarketplace.io/#/con
 
 ## License
 
-MIT. See `LICENSE`.
+MIT.

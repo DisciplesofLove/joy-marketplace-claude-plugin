@@ -42,15 +42,15 @@ Show the draft and revise until the creator is happy.
 
 Give the creator the next steps on Joy's own pages:
 
-1. If they don't have a store yet, open one at `https://joymarketplace.io/#/store/create`.
-2. Publish the listing at `https://joymarketplace.io/#/dashboard/publish`, pasting in the draft, or publish from the JoyCreate desktop app, available at `https://joymarketplace.io/#/create`.
+1. If they don't have a store yet, open one from Create store on Joy Marketplace's website.
+2. Publish the listing from Publish in their Joy Marketplace dashboard, pasting in the draft, or publish from the JoyCreate desktop app, which Joy Marketplace's website offers.
 3. Joy asks them to confirm the listing. That confirmation is theirs to make.
 
-Their store page is `https://joymarketplace.io/#/dashboard/my-store`.
+Their store is under My Store in their Joy Marketplace dashboard.
 
 ## Change an existing listing
 
-To reprice, pause or reopen a listing, send the creator to `https://joymarketplace.io/#/dashboard/my-store`. Help them redraft the text or rethink the price first if they want. Past sales are never undone.
+To reprice, pause or reopen a listing, send the creator to My Store in their Joy Marketplace dashboard. Help them redraft the text or rethink the price first if they want. Past sales are never undone.
 
 ## Never
 

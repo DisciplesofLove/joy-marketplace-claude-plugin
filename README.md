@@ -10,7 +10,7 @@ Joy Marketplace is where creators sell licenses to their AI and keep ownership o
 
 - "I need an agent that turns meeting notes into action items. Where do I look on Joy?"
 - "Here are two invoice-extraction models I found on Joy. Which should I license?"
-- "Do these license terms let me use this dataset in a paid product?"
+- "What do these license terms usually cover, and what should I ask the creator?"
 - "Help me write a Joy listing for my customer-support agent and price it."
 - "If I sell my dataset for $40, how much do I keep?"
 - "What does Joy Cloud cost?"
@@ -20,9 +20,13 @@ Joy Marketplace is where creators sell licenses to their AI and keep ownership o
 This plugin is four skills. It has no connector and runs no code.
 
 - `joy-find-agents`: work out what you need and open Joy's catalog already searched and filtered for it, then compare the listings you find
-- `joy-license-check`: read a listing's terms with you before you buy, so you know what you may and may not do with it
+- `joy-license-check`: explain in general terms what a listing's license wording usually covers, and what to ask the creator before you buy
 - `joy-publish-listing`: draft your title, description, terms and price, then walk you through publishing for free on the web or in the JoyCreate desktop app
 - `joy-pricing`: marketplace fees, what creators keep, and Joy Cloud plans
+
+## Not legal advice
+
+This plugin gives general information about license terms. It is not professional legal advice, and it doesn't tell you what a license means for your own situation. For that, ask the creator to confirm in writing and talk to a qualified lawyer. Draft license terms from `joy-publish-listing` are a starting point for a lawyer to review, not a finished legal document.
 
 ## You stay in charge
 

@@ -1,8 +1,8 @@
 {
   "name": "joy-marketplace",
   "displayName": "Joy Marketplace",
-  "version": "1.0.0",
-  "description": "Find, compare and license AI agents, models, datasets and prompts on Joy Marketplace, and get help publishing your own listing. Publishing is free; you only pay when you sell.",
+  "version": "1.1.0",
+  "description": "Find AI agents, models, datasets and prompts on Joy Marketplace, check a license before you buy, and get help writing, pricing and publishing your own listing. Publishing is free; you only pay when you sell.",
   "author": {
     "name": "Joy Marketplace",
     "url": "https://joymarketplace.io"

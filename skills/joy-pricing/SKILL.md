@@ -10,7 +10,7 @@ description: Explain what Joy Marketplace and Joy Cloud cost and what a creator 
 - Publishing is free, on the marketplace and from the JoyCreate desktop app.
 - On each sale, Joy takes 10% and payment processing takes 0.5%. The creator keeps 89.5%.
 - Worked example: a $20 license pays $2.00 to Joy, $0.10 to processing, and $17.90 to the creator.
-- Buyers pay in USDC. Creators are paid on each sale, into their own wallet.
+- Creators are paid on each sale.
 
 When a creator asks what they'd earn, do the sum for their price and expected sales, and show the three parts.
 

@@ -1,41 +1,35 @@
 ---
 name: joy-find-agents
-description: Search and browse Joy Marketplace for AI agents, models, datasets, prompts, LoRAs and MCP tools, and show a listing's price and license terms. Use when the user wants to find an AI agent or model for a job, asks what is on Joy Marketplace, names a Joy store or a .joy name, asks about a specific listing, or wants to compare listings before licensing one.
+description: Help the user work out what kind of AI agent, model, dataset, prompt set, LoRA or MCP tool they need, and open Joy Marketplace's catalog already searched and filtered for it. Use when the user wants to find an AI agent or model for a job, asks what kinds of things are sold on Joy Marketplace, or wants help comparing Joy listings they have found.
 ---
 
-# Find and compare listings on Joy Marketplace
+# Find listings on Joy Marketplace
 
-Joy Marketplace is where creators sell licenses to AI agents, models, datasets, prompts and tools, and keep ownership of their work. This skill uses the `joy-marketplace` connector, which reads the public catalog. Searching and browsing need no sign-in.
+Joy Marketplace is where creators sell licenses to AI agents, models, datasets, prompts and tools, and keep ownership of their work. This skill doesn't connect to Joy or read its catalog. It helps the user describe what they need and gives them a link that opens Joy's catalog already searched and filtered.
 
-## Find what the user needs
+## Work out what they need
 
-1. Turn the user's need into a short search, such as "invoice extraction agent" or "medical imaging dataset". Call `search_marketplace` with it. Use `kind` to narrow to `assets`, `stores` or `agents` when the user is clear about which they want.
-2. If the search is thin, try one or two other wordings, then `search_joy` for named listings, and `list_editions` for the newest listings.
-3. When the user names a store, call `get_store` with its handle or .joy name. When they give an exact .joy name such as `alice.joy` or `report-writer.alice.joy`, call `resolve_joy`. To see everything a store offers, call `walk_joy` on the store's name.
-4. Leave the network argument unset so every call uses the connector's default, and keep the same network for the whole task.
+Ask only what you can't tell from the conversation:
 
-## Show a listing
+- The job to be done, in a sentence: "turn meeting notes into action items", "label product photos"
+- The kind of listing that fits: use `references/categories.md` to match the job to a category
+- Anything that rules a listing out: commercial use, data that has to stay private, budget, how it has to run
 
-For any listing the user is interested in, call `get_asset` with its token id and, when you have it, its contract (token ids can repeat across stores), and give, in plain words:
+## Give the search link
 
-- What it is and who made it
-- Price per license, and the currency
-- How many licenses are left, and any per-buyer limit
-- The license and usage terms from the listing's own description or metadata. If the listing states no terms, say so plainly rather than guessing
-- Its reputation score, if it has one (`get_reputation`), and how many times it has sold (`list_purchases` filtered by token id)
-- The link to buy or read more: `https://joymarketplace.io/#/market/<contract>-<tokenId>`, using the listing contract and token id from `get_asset`
+Build the link from a short search, two to five words, and the category slug from `references/categories.md`:
 
-Link a store as `https://joymarketplace.io/#/store/<store handle>`.
+`https://joymarketplace.io/#/marketplace?q=<search words>&category=<slug>`
 
-## Compare
+Write spaces in the search words as `%20`, for example `https://joymarketplace.io/#/marketplace?q=meeting%20notes%20agent&category=agent`. Leave out `&category=` when no category fits, and give a second link with other words when the job can be described two ways. To browse everything, use `https://joymarketplace.io/#/marketplace`.
 
-When comparing, put two to four listings side by side on the points the user cares about: price, terms, sales, reputation and creator. Give your pick and the one reason for it, and point out anything a buyer should check, such as terms that limit commercial use.
+Tell the user what to look for on each listing: what it does, the price per license, how many licenses are left, the creator, and the license terms.
+
+## Compare listings they found
+
+When the user pastes or describes two to four listings, put them side by side on the points they care about: price, terms, what's included and the creator. Give your pick and the one reason for it, and point out anything to check before buying, such as terms that limit commercial use or a listing that states no terms at all.
 
 ## Good habits
 
-- Report only what the connector returned. Don't invent features, terms, prices or ratings.
-- Prices and supply change. Say they come from the marketplace as of now.
-- If the connector is not connected or a call fails, say so and send the user to `https://joymarketplace.io/#/marketplace` to browse there.
-- To license something, follow the `joy-buy-license` skill. To sell, follow `joy-publish-listing`.
-
-The category list in `references/categories.md` helps match a request to the right kind of listing.
+- You can't see the catalog, so never say a listing exists, or quote its price or terms, unless the user gave you those details.
+- To check a license before buying, follow the `joy-license-check` skill. To sell, follow `joy-publish-listing`.

@@ -2,39 +2,35 @@
 
 ![Joy Marketplace](assets/joy-icon.svg)
 
-Find, compare and license AI agents, models, datasets and prompts on [Joy Marketplace](https://joymarketplace.io), and get help publishing your own work, without leaving Claude.
+Find AI agents, models, datasets and prompts on [Joy Marketplace](https://joymarketplace.io), check a license before you buy, and get help writing, pricing and publishing your own listing, without leaving Claude.
 
 Joy Marketplace is where creators sell licenses to their AI and keep ownership of it. Publishing is free. Creators keep 89.5% of every sale.
 
 ## What you can ask Claude
 
-- "Find me an agent that turns meeting notes into action items."
-- "Compare the top three invoice-extraction models on Joy and tell me which to license."
-- "What are the license terms on this listing?"
+- "I need an agent that turns meeting notes into action items. Where do I look on Joy?"
+- "Here are two invoice-extraction models I found on Joy. Which should I license?"
+- "Do these license terms let me use this dataset in a paid product?"
 - "Help me write a Joy listing for my customer-support agent and price it."
 - "If I sell my dataset for $40, how much do I keep?"
 - "What does Joy Cloud cost?"
 
 ## What's included
 
-**Skills**
+This plugin is four skills. It has no connector and runs no code.
 
-- `joy-find-agents`: search and browse the marketplace, read a listing's price, supply, terms and reputation, and compare listings
-- `joy-buy-license`: lay out exactly what a license costs and send you to the listing page to buy it from your own wallet
+- `joy-find-agents`: work out what you need and open Joy's catalog already searched and filtered for it, then compare the listings you find
+- `joy-license-check`: read a listing's terms with you before you buy, so you know what you may and may not do with it
 - `joy-publish-listing`: draft your title, description, terms and price, then walk you through publishing for free on the web or in the JoyCreate desktop app
 - `joy-pricing`: marketplace fees, what creators keep, and Joy Cloud plans
 
-**Connector**
+## You stay in charge
 
-The `joy-marketplace` connector reads Joy Marketplace's public catalog: listings, stores, agents, reputation and sales. Searching and browsing need no account. If you sign in to the connector, Claude can also list your own stores and licenses.
-
-## Your wallet stays yours
-
-Claude never pays, signs or sends anything for you. Buying a license, opening a store and publishing a listing are confirmed by you, in your own wallet, on Joy Marketplace's own pages. Claude will never ask for a private key, seed phrase or password.
+Claude never buys, pays, signs or publishes anything for you. Buying a license, opening a store and publishing a listing are done by you, on Joy Marketplace's own pages. Claude will never ask for a password or any other secret.
 
 ## Data
 
-The plugin sends your search words, and the listing, store or wallet identifiers you ask about, to Joy Marketplace's server at the address in `.mcp.json`, which returns public marketplace data. If you sign in to the connector, your Joy account token is sent so the server can list your own stores and licenses. The plugin stores nothing itself and sends data nowhere else. See the [Joy Marketplace privacy policy](https://joymarketplace.io/#/privacy) and [terms](https://joymarketplace.io/#/terms).
+The plugin sends nothing anywhere. It has no connector, makes no network calls and stores nothing. It gives you links to Joy Marketplace's website, which you open yourself. See the [Joy Marketplace privacy policy](https://joymarketplace.io/#/privacy) and [terms](https://joymarketplace.io/#/terms).
 
 ## Support
 

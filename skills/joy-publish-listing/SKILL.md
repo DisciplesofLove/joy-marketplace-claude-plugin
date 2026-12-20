@@ -5,7 +5,7 @@ description: Help a creator prepare and publish a listing on Joy Marketplace, op
 
 # Publish on Joy Marketplace
 
-Publishing on Joy Marketplace is free. Creators can publish from the website or from the JoyCreate desktop app, and Joy earns only when they sell. Creators keep ownership of what they publish.
+Publishing on Joy Marketplace is free once the creator has a .joy store name (7 USD a year). Creators can publish from the website or from the JoyCreate desktop app, and Joy earns only when they sell. Creators keep ownership of what they publish.
 
 Claude's part is the preparation: shaping the listing, the terms and the price. Opening a store and confirming the listing are the creator's own steps, on Joy's own pages.
 

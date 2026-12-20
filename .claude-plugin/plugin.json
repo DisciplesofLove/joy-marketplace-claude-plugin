@@ -1,7 +1,7 @@
 {
   "name": "joy-marketplace",
   "displayName": "Joy Marketplace",
-  "version": "1.1.2",
+  "version": "1.1.3",
   "description": "Find AI agents, models, datasets and prompts on Joy Marketplace, understand common license terms before you buy (general information, not legal advice), and get help writing, pricing and publishing your own listing.",
   "author": {
     "name": "Joy Marketplace",

@@ -4,7 +4,7 @@
 
 Find AI agents, models, datasets and prompts on [Joy Marketplace](https://joymarketplace.io), check a license before you buy, and get help writing, pricing and publishing your own listing, without leaving Claude.
 
-Joy Marketplace is where creators sell licenses to their AI and keep ownership of it. Publishing is free. Creators keep 89.5% of every sale.
+Joy Marketplace is where creators sell licenses to their AI and keep ownership of it. Publishing is free once you have a .joy store name (7 USD a year). Creators keep 89.5% of every sale.
 
 ## What you can ask Claude
 
@@ -21,7 +21,7 @@ This plugin is four skills. It has no connector and runs no code.
 
 - `joy-find-agents`: work out what you need, which category and search words to use on Joy Marketplace, then compare the listings you find
 - `joy-license-check`: explain in general terms what a listing's license wording usually covers, and what to ask the creator before you buy
-- `joy-publish-listing`: draft your title, description, terms and price, then walk you through publishing for free on the web or in the JoyCreate desktop app
+- `joy-publish-listing`: draft your title, description, terms and price, then walk you through publishing on the web or in the JoyCreate desktop app
 - `joy-pricing`: marketplace fees, what creators keep, and Joy Cloud plans
 
 ## Not legal advice
